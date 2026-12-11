@@ -1,11 +1,8 @@
-# C/C++ build outputs
 *.o
 *.obj
 *.exe
 a.out
 *.dSYM/
-build/
-
 /lab3prog/lab1
 /lab3prog/lab4
 /lab3prog/lab5
@@ -13,16 +10,5 @@ build/
 /lab3prog/lab7
 /lab3prog/lab8
 /lab3prog/saper
-/lab3prog/test
 /lab3prog/test1
 /lab9_git/sort
-
-# Python and Jupyter
-__pycache__/
-*.pyc
-.venv/
-.ipynb_checkpoints/
-
-# Operating system files
-.DS_Store
-Thumbs.db
